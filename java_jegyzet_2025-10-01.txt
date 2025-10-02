@@ -1,0 +1,4 @@
+JavaBean
+- def. konstruktor
+- setter / getter mindenhez
+- Serializable
